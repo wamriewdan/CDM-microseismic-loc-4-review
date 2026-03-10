@@ -31,6 +31,7 @@ model/*.pt
 
 # Claude Code internal files
 .claude/
+CLAUDE.md
 
 # Editor history
 .history/

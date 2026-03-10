@@ -8,7 +8,7 @@ Key objectives:
 - Benchmark against a CNN baseline.
 - Provide reproducible scripts and pre-computed results.
 
-This repository provides reproducible materials for the paper **Conditional Diffusion Model for Robust 3-D Microseismic Event Localization from Noisy Waveforms** by authors **Wamriew D., and Alkhalifa T.**
+This repository provides reproducible materials for the paper **Conditional Diffusion Model for Robust 3-D Microseismic Event Localization from Noisy Waveforms** by authors **Wamriew D., and Alkhalifah T.**
 
 [Click here](https://kaust.sharepoint.com/:f:/r/sites/M365_Deepwave_Documents/Shared%20Documents/Restricted%20Area/DW0070) to access the Project Report. Authentication to the _Restricted Area_ filespace is required.
 
@@ -19,7 +19,7 @@ This repository provides reproducible materials for the paper **Conditional Diff
 │   ├── checkpoints/v2/    # Pre-trained CNN checkpoint (best_model.pth)
 │   └── cnn_scripts/       # Model, datasets, training, and evaluation scripts
 ├── asset/                 # Architecture figure
-├── data/                  # Pre-computed results and analysis outputs
+├── data/                  # Pre-computed results and analysis outputs (download separately)
 │   ├── test_output.pt                       # CDM test predictions (607 MB)
 │   ├── cnn_testing_data.pt                  # CNN test set (126 MB)
 │   ├── cnn_sensitivity_analysis_data.pt     # Sensitivity test data (564 MB)
@@ -29,9 +29,8 @@ This repository provides reproducible materials for the paper **Conditional Diff
 │   ├── sensitivity_analysis/               # Noise sensitivity analysis (1.9 GB)
 │   ├── uncertainty_quantification/         # UQ with 1000 realizations
 │   └── uncertainty_quantification_full_new/ # Full UQ with coordinate outputs
-├── model/                 # Pre-trained model checkpoints
-│   ├── trained_model.pt        # Conditional Diffusion Model (1.0 GB)
-│   └── baseline_cnn_model.pth  # CNN baseline (25 MB)
+├── model/                 # Pre-trained CDM checkpoint (download separately)
+│   └── trained_model.pt        # Conditional Diffusion Model (1.0 GB)
 ├── notebooks/             # Jupyter notebooks for reproducing paper results
 │   └── reproduce_results_figures.ipynb
 ├── scripts/               # CDM utility scripts (model factory, testing, visualization)
@@ -42,19 +41,20 @@ This repository provides reproducible materials for the paper **Conditional Diff
 
 # 📥 Data & Pretrained Models
 
-Pre-computed results and trained model checkpoints are already included in the repository:
+Large data files and trained model weights are **not stored in this repository** due to size constraints. They must be downloaded separately from the project maintainer and placed in the corresponding directories:
 
-- `data/` — contains test predictions, sensitivity analysis results, uncertainty quantification outputs, and field event data
-- `model/` — contains trained checkpoints for both the CDM (`trained_model.pt`) and CNN baseline (`baseline_cnn_model.pth`)
-- `CNN_baseline/checkpoints/v2/` — contains the CNN checkpoint used in training and evaluation
+- `data/` — pre-computed test predictions, sensitivity analysis results, uncertainty quantification outputs, and field event data
+- `model/` — trained CDM checkpoint (`trained_model.pt`, 1.0 GB)
+
+The **CNN baseline checkpoint** (`CNN_baseline/checkpoints/v2/best_model.pth`) is included directly in this repository.
 
 # Getting started :space_invader: :robot:
 ## ⚙️ Installation
 ### Using Conda
 Clone the repository:
 ```bash
-git clone https://github.com/wamriewdan/CDM-microseismic-loc-review.git
-cd CDM-microseismic-loc-review
+git clone https://github.com/wamriewdan/CDM-microseismic-loc-4-review.git
+cd CDM-microseismic-loc-4-review
 ```
 To ensure reproducibility of the results, we suggest using the `environment.yml` file when creating an environment.
 
@@ -112,7 +112,7 @@ If you use this work, please cite:
   author  = {Wamriew, Daniel and Alkhalifah, Tariq},
   year    = {2025},
   howpublished = {GitHub Repository},
-  url     = {https://github.com/wamriewdan/Conditional-diffusion-4-microseismic-loc-dev}
+  url     = {https://github.com/wamriewdan/CDM-microseismic-loc-4-review}
 }
 ```
 
