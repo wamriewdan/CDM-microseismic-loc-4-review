@@ -89,7 +89,7 @@ Open and run `notebooks/reproduce_results_figures.ipynb` to reproduce all figure
 
 | Model | MAE X (m) | MAE Y (m) | MAE Z (m) | R² X | R² Y | R² Z |
 |-------|-----------|-----------|-----------|------|------|------|
-| CDM   | 18.0      | —         | 21.5      | 0.929| —    | 0.816|
+| CDM   | 18.0      | 12.4      | 21.5      | 0.929| 0.98 | 0.816|
 | CNN   | 28.5      | 32.4      | 28.7      | 0.988| 0.990| 0.936|
 
 # 🧪 Project Status
