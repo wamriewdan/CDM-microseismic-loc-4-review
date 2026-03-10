@@ -53,8 +53,8 @@ Pre-computed results and trained model checkpoints are already included in the r
 ### Using Conda
 Clone the repository:
 ```bash
-git clone https://github.com/DeepWave-KAUST/Conditional-diffusion-4-microseismic-loc-dev.git
-cd Conditional-diffusion-4-microseismic-loc-dev
+git clone https://github.com/wamriewdan/CDM-microseismic-loc-review.git
+cd CDM-microseismic-loc-review
 ```
 To ensure reproducibility of the results, we suggest using the `environment.yml` file when creating an environment.
 
@@ -112,7 +112,7 @@ If you use this work, please cite:
   author  = {Wamriew, Daniel and Alkhalifah, Tariq},
   year    = {2025},
   howpublished = {GitHub Repository},
-  url     = {https://github.com/DeepWave-KAUST/Conditional-diffusion-4-microseismic-loc-dev}
+  url     = {https://github.com/wamriewdan/Conditional-diffusion-4-microseismic-loc-dev}
 }
 ```
 
